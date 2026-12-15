@@ -3,8 +3,8 @@ import csv
 import datetime
 import os
 
-links = [      #INPUT A LINKS TO TELEGRAM CHANNELS YOU WANT TO PARSE
-    "https://t.me/pytnproject 
+links = [ # YOU CAN ADD YOUR LINKS LIST
+    "https://t.me/pytnproject",
 ]
 
 k = Keys()
@@ -17,8 +17,8 @@ for link in links:
 	except Exception as e:
 		results.append((link,None,str(e)))
 
-output_dir = "TYPE_YOUR_PATH" #YOURPATH TO OUTPUT CSV
-base_name = "telegram_subs" 
+output_dir = "YOUR_DIR_PATH_TO_OUTPUT"
+base_name = "BASE_NAME"
 
 os.makedirs(output_dir,exist_ok=True)
 
@@ -28,7 +28,7 @@ full_path = os.path.join(output_dir,filename)
 
 with open(full_path,"w",newline="",encoding="utf-8") as f:
 	writer = csv.writer(f)
-	writer.writerow(["link","subscribers","status"])
+	writer.writerow(["Link","Subscribers","Status"])
 	writer.writerows(results)
 
 print(f"Done. {len(results)} rows saved to {full_path}")
