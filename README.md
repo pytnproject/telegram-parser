@@ -54,5 +54,5 @@ python3 ~/pytnproject/main.py
 
 Run via cron (automatic monthly run) (optional)
 
-Important: cron does not load your shell profile and does not automatically use your virtual environment. That is why the absolute path to the venv's Python interpreter must be specified explicitly.
+`Important: cron does not load your shell profile and does not automatically use your virtual environment. That is why the absolute path to the venv's Python interpreter must be specified explicitly.`
 
